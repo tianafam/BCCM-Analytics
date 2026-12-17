@@ -30,9 +30,9 @@ Analytical consideration: Changes in a Top 100 ranking do not necessarily reflec
 Dashboard 3 — Australian care needs & co-operative opportunities
 Question: Where could BCCM investigate opportunities to strengthen existing care CMEs and support Care Together initiatives, in light of regional demand and service availability?
 This page integrates care-related indicators and the distribution of care co-operatives and mutuals across Australia. It has three analytical components:
-Care demand signals — older population share and growth, NDIS participation rates, core-activity assistance needs and multiple long-term health conditions.
-Service availability — aged care service and occupancy measures, NDIS participant-to-provider pressure, disability CME presence, primary/allied health CME networks and GP workforce availability.
-Co-operative network — geographic distribution of listed care CMEs and the existing Care Together organisations, supporting exploration of potential partnerships, service coordination and workforce development.
+- Care demand signals — older population share and growth, NDIS participation rates, core-activity assistance needs and multiple long-term health conditions.
+- Service availability — aged care service and occupancy measures, NDIS participant-to-provider pressure, disability CME presence, primary/allied health CME networks and GP workforce availability.
+- Co-operative network — geographic distribution of listed care CMEs and the existing Care Together organisations, supporting exploration of potential partnerships, service coordination and workforce development.
 
 Analytical consideration: These indicators are signals of possible demand and service pressure; they do not directly measure unmet need or patient waiting times. Sources use different reporting periods and geographies, so interpretations require caution.
 Data and analytical methods
