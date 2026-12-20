@@ -1,5 +1,7 @@
 Industry context: Business Council of Co-operatives and Mutuals (BCCM)
 Tools: Microsoft Power BI, Power Query, Excel, data modelling and data visualisation
+<img width="1376" height="772" alt="image" src="https://github.com/user-attachments/assets/937cd14d-89e4-4e24-8872-2ae588a500aa" />
+
 
 Project overview
 This university team project developed an interactive Power BI dashboard to support data exploration of Australia's co-operative and mutual enterprise (CME) sector. It brings together three complementary analytical perspectives:
